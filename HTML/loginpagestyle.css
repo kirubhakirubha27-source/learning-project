@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    margin: 0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(purple.jpeg);
+    background-size: cover;
+    background-position: center;
+    
+    
+}
+header{
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+}
+.loginbox{
+    width: 420px;
+    padding: 40px;
+    position: relative;
+    background-color: rgba(171, 59, 143, 0.488) ;
+    border: 3px solid rgba(255, 255, 255, 0.329);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.625);
+    color: white;
+    border-radius: 20px;
+
+}
+.loginbox h1 {
+    font-size: 5rem;
+    font-weight: 600;
+    text-align: center;
+ 
+}
+
+.input-group{
+    margin:10px 0;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: row;
+    font-size: medium;
+}
+
+.loginbox input{
+    
+    width: 300px;
+    height: 30px;
+    border-radius: 100px;
+    border: 1px solid gray;
+    font-size: 1.6rem;
+    padding: 0 10px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.loginbox input:hover{
+    border-color: #191418;
+    box-shadow: 0 0 8px #191418;
+    transition: 0.3s;
+}
+
+.loginbox label{
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-right: 10px;
+    text-align: center;
+}
+.input-icon{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.input-icon i{
+    position: absolute;
+    right: 10px;
+    font-size: 1.8rem;
+    color: rgb(133, 71, 107);
+}
+
+.remember-forget{
+    margin: 15px 0;
+    font-size: 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.remember-forget input{
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+    border: 1px solid rgb(133, 71, 107);
+    border-radius: 5px;
+   
+}
+
+.remember-forget label{
+    color: white;
+    text-align: left;
+    position: absolute;
+    display: flex;
+   
+}
+
+
+.remember-forget a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    position: absolute;
+    text-align: right;
+    right: 20px;
+}
+.remember-forget a:hover{
+    text-decoration: underline;
+}
+.btn{
+    width: 100%;
+    padding: 15px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: white;
+    background-color: rgb(133, 71, 118);
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.btn:hover{
+    background-color: rgb(171, 59, 143);
+    transition: 0.3s;
+}
+.acct{
+    margin-top: 20px;
+    font-size: 1.4rem;
+    text-align: center;
+
+}
+.acct a{
+    color: rgb(2, 10, 255);
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+}
